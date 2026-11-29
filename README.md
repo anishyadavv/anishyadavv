@@ -4,15 +4,6 @@
 
 <p align="left">My name is Anish and I'm a Developer from Punjab</p>
 
-###
-
-<h2 align="left">About me</h2>
-
-###
-
-###
-
-<h2 align="left">I code with</h2>
 
 ###
 

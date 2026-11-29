@@ -10,8 +10,6 @@
 
 ###
 
-<p align="left">✨ Creating bugs since 2021<br>📚 I'm currently learning Next Js<br>🎯 Goals: Aspire to be a Frontend Developer<br>🎲 Fun fact:  I once spent an entire day debugging a single line of code, only to realize the issue was a missing semicolon.</p>
-
 ###
 
 <h2 align="left">I code with</h2>
